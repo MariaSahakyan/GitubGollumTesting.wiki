@@ -1,14 +1,7 @@
-# H1
-## H2
-### H3
-#### H4
-##### H5
-###### H6
+<dl>
+  <dt>Definition list</dt>
+  <dd>Is something people use sometimes.</dd>
 
-Alternatively, for H1 and H2, an underline-ish style:
-
-Alt-H1
-======
-
-Alt-H2
-------//github.com/MariaSahakyan/GitubGollumTesting/wiki/ext)
+  <dt>Markdown in HTML</dt>
+  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
+</dl>
